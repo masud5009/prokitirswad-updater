@@ -1,13 +1,14 @@
 {
-    "latest_version": "2.0.0",
-    "release_date": "1st November, 2026",
-    "codename": "Prokitir Swad v2.0",
+    "latest_version": "2.1.0",
+    "release_date": "6th December, 2026",
+    "codename": "Prokitir Swad v2.1",
     "min_php": "8.1",
-    "download_url": "https://github.com/masud5009/prokitirswad-updater/releases/download/v2.0.0/update-v2.zip",
+    "download_url": "https://github.com/masud5009/prokitirswad-updater/releases/download/v2.1.0/update-v2.1.0.zip",
     "changelog": [
-        "Automated 1-Click System Update & Manual Zip installer",
-        "New Landing Page themes (Quick Order, Ghee theme)",
-        "Sales & Inventory Analytics improvements",
-        "Dark mode minimized sidebar navigation fixes"
+        "Progressive Web App (PWA) for Storefront & Admin/Rider Portal with offline support and auto-generated icons",
+        "Order Map Navigator with free OSM/OSRM delivery route planner, direction filters, full-page mode & mobile UI",
+        "Riders system role, order rider assignment, strict rider scoping & Rider Dashboard",
+        "Delivery Sectors management, dynamic customer/order sector lookup & Order Notes",
+        "Admin quick-item saving during order creation, dynamic permission guards & profile avatar improvements"
     ]
 }
