@@ -1,14 +1,14 @@
 {
-    "latest_version": "2.1.0",
-    "release_date": "6th December, 2026",
-    "codename": "Prokitir Swad v2.1",
+    "latest_version": "2.2.0",
+    "release_date": "8th December, 2026",
+    "codename": "Prokitir Swad v2.2",
     "min_php": "8.1",
-    "download_url": "https://github.com/masud5009/prokitirswad-updater/releases/download/v2.1.0/update-v2.1.0.zip",
+    "download_url": "https://github.com/masud5009/prokitirswad-updater/releases/download/v2.2.0/update-v2.2.0.zip",
     "changelog": [
-        "Progressive Web App (PWA) for Storefront & Admin/Rider Portal with offline support and auto-generated icons",
-        "Order Map Navigator with free OSM/OSRM delivery route planner, direction filters, full-page mode & mobile UI",
-        "Riders system role, order rider assignment, strict rider scoping & Rider Dashboard",
-        "Delivery Sectors management, dynamic customer/order sector lookup & Order Notes",
-        "Admin quick-item saving during order creation, dynamic permission guards & profile avatar improvements"
+        "Product & Variant Purchase Price tracking with v2.2 automatic backfill and order cost snapshots",
+        "Realized Total Profit & Today Profit dashboard KPIs with COGS, currency-normalized Ad Spend & Expenses",
+        "Rider Delivery / Transport Cost tracking synced two-way between Daily Expenses and Rider Panel",
+        "Unified dark-slate rich breakdown tooltips across the admin panel",
+        "Direct All Orders sidebar menu for Riders, 5-column Rider Deposit summary row & mobile UI fixes"
     ]
 }
