@@ -1,14 +1,14 @@
 {
-    "latest_version": "2.3.0",
-    "release_date": "9th December, 2026",
-    "codename": "Prokitir Swad v2.3",
+    "latest_version": "2.4.0",
+    "release_date": "12th December, 2026",
+    "codename": "Prokitir Swad v2.4",
     "min_php": "8.1",
-    "download_url": "https://github.com/masud5009/prokitirswad-updater/releases/download/v2.3.0/update-v2.3.0.zip",
+    "download_url": "https://github.com/masud5009/prokitirswad-updater/releases/download/v2.4.0/update-v2.4.0.zip",
     "changelog": [
-        "Structured rich explanation tooltips across Admin Dashboard and Rider Dashboard KPIs",
-        "Date-Wise Order Summary card on Admin Dashboard with pending, confirmed, cancelled counts and transport/amount totals",
-        "No-reload AJAX Date-Wise Rider Summary, Search, and tabbed Transactions / Assigned Orders across Admin Rider Details and Rider Panel",
-        "Dedicated My Deposits transaction page, Deposit to Admin shortcut, and streamlined Deposit & Delivery Cost offcanvas",
-        "A-to-Z Transaction View Mode modal, all-time Rider Dashboard KPIs, and sidebar active state fix for Admin Details"
+        "Mobile-first Rider Panel redesign with app-like frosted bottom navigation bar and floating Map Navigator button",
+        "Streamlined Rider top bar, off-canvas sidebar drawer, and 2-column responsive Dashboard & My Deposits KPI grids",
+        "Dedicated mobile Rider Order Cards on All Orders with one-tap Call, WhatsApp, Map focus, navigation, and inline status updates",
+        "Map Navigator deep-link focus support (?focus=<order_id>) directly from rider order cards",
+        "Unified Admin Panel theme tokens (Light & Dark mode) across the entire Rider Panel UX"
     ]
 }
