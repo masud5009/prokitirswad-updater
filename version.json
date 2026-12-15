@@ -1,14 +1,14 @@
 {
-    "latest_version": "2.4.0",
-    "release_date": "12th December, 2026",
-    "codename": "Prokitir Swad v2.4",
+    "latest_version": "2.5.0",
+    "release_date": "15th December, 2026",
+    "codename": "Prokitir Swad v2.5",
     "min_php": "8.1",
-    "download_url": "https://github.com/masud5009/prokitirswad-updater/releases/download/v2.4.0/update-v2.4.0.zip",
+    "download_url": "https://github.com/masud5009/prokitirswad-updater/releases/download/v2.5.0/update-v2.5.0.zip",
     "changelog": [
-        "Mobile-first Rider Panel redesign with app-like frosted bottom navigation bar and floating Map Navigator button",
-        "Streamlined Rider top bar, off-canvas sidebar drawer, and 2-column responsive Dashboard & My Deposits KPI grids",
-        "Dedicated mobile Rider Order Cards on All Orders with one-tap Call, WhatsApp, Map focus, navigation, and inline status updates",
-        "Map Navigator deep-link focus support (?focus=<order_id>) directly from rider order cards",
-        "Unified Admin Panel theme tokens (Light & Dark mode) across the entire Rider Panel UX"
+        "Delivery sector grouping & drag-to-reorder order cards in Rider All Orders panel",
+        "Off-canvas filter drawer, mobile action header, and sidebar logout shortcut in Rider Panel",
+        "Automatic invoice PDF regeneration on order status/payment updates and template changes",
+        "Enhanced product invoice layout with billing/shipping fallback, delivery sector, and Steadfast QR support",
+        "Product management table action menu polish and order billing address fallback improvements"
     ]
 }
