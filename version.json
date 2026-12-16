@@ -1,14 +1,13 @@
 {
-    "latest_version": "3.0.0",
+    "latest_version": "3.1.0",
     "release_date": "16th December, 2026",
-    "codename": "Prokitir Swad v3.0",
+    "codename": "Prokitir Swad v3.1",
     "min_php": "8.1",
-    "download_url": "https://github.com/masud5009/prokitirswad-updater/releases/download/v3.0.0/update-v3.0.0.zip",
+    "download_url": "https://github.com/masud5009/prokitirswad-updater/releases/download/v3.1.0/update-v3.1.0.zip",
     "changelog": [
-        "Redesigned Admin Dashboard with 20 stat cards (5 per row) and Date-Wise Order Summary with Total Cost & Net Profit breakdown popups",
-        "Transport & Ads expense category analytics unified across Dashboard, Accounts, Financial Reports, and Facebook Ads",
-        "Multi-step Order Create & Edit UI with order items card, live summary sidebar, and submission loading indicator",
-        "Google Maps link field, validation, migration, and integration across Order Details and Rider Panel cards",
-        "Enhanced Sales Reports page with product quantity summary, filter fields, Google Maps links, and OrderItemsSummary helper"
+        "Server-side search and pagination on Registered Customers with +880 and Bangla digit phone search across Registered Customers and Create Order",
+        "Reliable customer lookup and auto-fill in Create Order, clearing stale customer details when a new phone number is entered",
+        "Unified Edit Order layout by removing the separate Billing box so billing address follows shipping address",
+        "Improved table action menu overflow handling and Default Stock display for non-variant products"
     ]
 }
