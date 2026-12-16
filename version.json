@@ -1,14 +1,14 @@
 {
-    "latest_version": "2.5.0",
-    "release_date": "15th December, 2026",
-    "codename": "Prokitir Swad v2.5",
+    "latest_version": "3.0.0",
+    "release_date": "16th December, 2026",
+    "codename": "Prokitir Swad v3.0",
     "min_php": "8.1",
-    "download_url": "https://github.com/masud5009/prokitirswad-updater/releases/download/v2.5.0/update-v2.5.0.zip",
+    "download_url": "https://github.com/masud5009/prokitirswad-updater/releases/download/v3.0.0/update-v3.0.0.zip",
     "changelog": [
-        "Delivery sector grouping & drag-to-reorder order cards in Rider All Orders panel",
-        "Off-canvas filter drawer, mobile action header, and sidebar logout shortcut in Rider Panel",
-        "Automatic invoice PDF regeneration on order status/payment updates and template changes",
-        "Enhanced product invoice layout with billing/shipping fallback, delivery sector, and Steadfast QR support",
-        "Product management table action menu polish and order billing address fallback improvements"
+        "Redesigned Admin Dashboard with 20 stat cards (5 per row) and Date-Wise Order Summary with Total Cost & Net Profit breakdown popups",
+        "Transport & Ads expense category analytics unified across Dashboard, Accounts, Financial Reports, and Facebook Ads",
+        "Multi-step Order Create & Edit UI with order items card, live summary sidebar, and submission loading indicator",
+        "Google Maps link field, validation, migration, and integration across Order Details and Rider Panel cards",
+        "Enhanced Sales Reports page with product quantity summary, filter fields, Google Maps links, and OrderItemsSummary helper"
     ]
 }
