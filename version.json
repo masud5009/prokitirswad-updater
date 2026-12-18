@@ -1,13 +1,14 @@
 {
-    "latest_version": "3.1.0",
-    "release_date": "16th December, 2026",
-    "codename": "Prokitir Swad v3.1",
+    "latest_version": "3.2.0",
+    "release_date": "19th December, 2026",
+    "codename": "Prokitir Swad v3.2",
     "min_php": "8.1",
-    "download_url": "https://github.com/masud5009/prokitirswad-updater/releases/download/v3.1.0/update-v3.1.0.zip",
+    "download_url": "https://github.com/masud5009/prokitirswad-updater/releases/download/v3.2.0/update-v3.2.0.zip",
     "changelog": [
-        "Server-side search and pagination on Registered Customers with +880 and Bangla digit phone search across Registered Customers and Create Order",
-        "Reliable customer lookup and auto-fill in Create Order, clearing stale customer details when a new phone number is entered",
-        "Unified Edit Order layout by removing the separate Billing box so billing address follows shipping address",
-        "Improved table action menu overflow handling and Default Stock display for non-variant products"
+        "Normalized order statuses to four core values (pending, confirmed, delivered, cancelled) with migration and separate courier statuses",
+        "Added Order Product Summary panel and OrderProductSummaryService on All Orders with multi-language product search",
+        "Added Rider Details date summary grid, transactions & orders management views, and delivery sector filtering in Rider Ledger",
+        "Added order date filtering to Sales Index and Dashboard Summary with updated profit analytics and chart scripts",
+        "Refactored Rider Dashboard layout, tooltips, and map navigator cards; enhanced sales reports, dark mode styling, and order details display"
     ]
 }
