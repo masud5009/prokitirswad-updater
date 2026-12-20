@@ -1,14 +1,16 @@
 {
-    "latest_version": "3.2.0",
-    "release_date": "19th December, 2026",
-    "codename": "Prokitir Swad v3.2",
+    "latest_version": "3.3.0",
+    "release_date": "20th December, 2026",
+    "codename": "Prokitir Swad v3.3",
     "min_php": "8.1",
-    "download_url": "https://github.com/masud5009/prokitirswad-updater/releases/download/v3.2.0/update-v3.2.0.zip",
+    "package_type": "full",
+    "download_url": "https://raw.githubusercontent.com/masud5009/prokitirswad-updater/main/releases/update-v3.3.0.zip",
+    "sha256": "ea867f4d269768991bd54a8214670c523e9f37df40d89d67bd1baf676bdf5f83",
+    "composer_lock_hash": "98c16f7a041260d9a2bb083347166c53f8a1048753f4d5a9f5a9f11c70d8fe0f",
     "changelog": [
-        "Normalized order statuses to four core values (pending, confirmed, delivered, cancelled) with migration and separate courier statuses",
-        "Added Order Product Summary panel and OrderProductSummaryService on All Orders with multi-language product search",
-        "Added Rider Details date summary grid, transactions & orders management views, and delivery sector filtering in Rider Ledger",
-        "Added order date filtering to Sales Index and Dashboard Summary with updated profit analytics and chart scripts",
-        "Refactored Rider Dashboard layout, tooltips, and map navigator cards; enhanced sales reports, dark mode styling, and order details display"
+        "Replaced delta git-diff updater with cPanel-safe Full Core Snapshot update engine (zero file mismatch even when intermediate updates are skipped)",
+        "Added strict code allowlist and protected paths so .env, .htaccess, storage, invoices, PWA icons, and all uploaded images are never overwritten or deleted",
+        "Added additive-only smart language JSON merge (existing translations are preserved; only missing keys are appended)",
+        "Added SHA-256 verification, manifest validation, staging extract, maintenance mode, targeted backup, automatic rollback on failure, OPcache reset, and History & Rollback tab"
     ]
 }
