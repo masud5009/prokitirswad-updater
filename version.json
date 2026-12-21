@@ -1,16 +1,17 @@
 {
-    "latest_version": "3.3.0",
-    "release_date": "20th December, 2026",
-    "codename": "Prokitir Swad v3.3",
+    "latest_version": "3.4.0",
+    "release_date": "21st December, 2026",
+    "codename": "Prokitir Swad v3.4",
     "min_php": "8.1",
     "package_type": "full",
-    "download_url": "https://raw.githubusercontent.com/masud5009/prokitirswad-updater/main/releases/update-v3.3.0.zip",
-    "sha256": "ea867f4d269768991bd54a8214670c523e9f37df40d89d67bd1baf676bdf5f83",
+    "download_url": "https://raw.githubusercontent.com/masud5009/prokitirswad-updater/main/releases/update-v3.4.0.zip",
+    "sha256": "d0e2017d70d9704338ae35cb107e8030aab37225f06934d52b3652e90c1ed6c1",
     "composer_lock_hash": "98c16f7a041260d9a2bb083347166c53f8a1048753f4d5a9f5a9f11c70d8fe0f",
     "changelog": [
-        "Replaced delta git-diff updater with cPanel-safe Full Core Snapshot update engine (zero file mismatch even when intermediate updates are skipped)",
-        "Added strict code allowlist and protected paths so .env, .htaccess, storage, invoices, PWA icons, and all uploaded images are never overwritten or deleted",
-        "Added additive-only smart language JSON merge (existing translations are preserved; only missing keys are appended)",
-        "Added SHA-256 verification, manifest validation, staging extract, maintenance mode, targeted backup, automatic rollback on failure, OPcache reset, and History & Rollback tab"
+        "Updated ProfitAnalyticsService to filter orders strictly by delivery_date (excluding records where delivery_date is NULL)",
+        "Updated Admin Dashboard Today's Earning, Today's Profit, stat trends, Daily Earning Overview chart, and Date-Wise Order Summary to use delivery_date",
+        "Updated Date-Wise Order Summary card links to filter All Orders by delivery_date instead of order_date",
+        "Updated Financial Reports (profit, pending sales, and refunded sales) to filter orders strictly by delivery_date",
+        "Added unit test coverage verifying strict delivery_date filtering and NULL exclusion"
     ]
 }
