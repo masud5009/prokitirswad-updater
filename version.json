@@ -1,17 +1,19 @@
 {
-    "latest_version": "3.4.0",
-    "release_date": "21st December, 2026",
-    "codename": "Prokitir Swad v3.4",
+    "latest_version": "3.5.0",
+    "release_date": "23rd December, 2026",
+    "codename": "Prokitir Swad v3.5",
     "min_php": "8.1",
     "package_type": "full",
-    "download_url": "https://raw.githubusercontent.com/masud5009/prokitirswad-updater/main/releases/update-v3.4.0.zip",
-    "sha256": "d0e2017d70d9704338ae35cb107e8030aab37225f06934d52b3652e90c1ed6c1",
+    "download_url": "https://raw.githubusercontent.com/masud5009/prokitirswad-updater/main/releases/update-v3.5.0.zip",
+    "sha256": "fdb40ace1018e589b6f8ec817b3ecb0849ff89a8517112ebdcf63f55912f99a8",
     "composer_lock_hash": "98c16f7a041260d9a2bb083347166c53f8a1048753f4d5a9f5a9f11c70d8fe0f",
     "changelog": [
-        "Updated ProfitAnalyticsService to filter orders strictly by delivery_date (excluding records where delivery_date is NULL)",
-        "Updated Admin Dashboard Today's Earning, Today's Profit, stat trends, Daily Earning Overview chart, and Date-Wise Order Summary to use delivery_date",
-        "Updated Date-Wise Order Summary card links to filter All Orders by delivery_date instead of order_date",
-        "Updated Financial Reports (profit, pending sales, and refunded sales) to filter orders strictly by delivery_date",
-        "Added unit test coverage verifying strict delivery_date filtering and NULL exclusion"
+        "Added Registered Customers edit functionality with full validation, profile image upload/removal, delivery sector selection, and action button",
+        "Added hybrid Auto + Manual Customer Ranking & Tagging system (Platinum, Gold, Silver, Regular, New tiers, custom tags, At-Risk & High Cancel Risk flags, admin notes, manual tier override)",
+        "Added Customer 360 Profile page, Top Customers & Segments Leaderboard with CSV export, and configurable Tags & Auto Tier Rules settings",
+        "Added compact customer tier, tag, and risk badges on All Orders list and Order Details pages",
+        "Fixed OrderController::update() to preserve existing order item purchase_price and snapshot metadata when editing past orders",
+        "Added Bangla-to-English phone digit normalization across middleware, model casts, search, and frontend inputs with unit tests",
+        "Updated dashboard date-wise summary and refined Customer Management UI consistency across light and dark modes"
     ]
 }
